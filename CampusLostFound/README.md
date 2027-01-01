@@ -11,18 +11,6 @@ I first built this project in Python, and this is my Java (Swing) version.
 - Choose a status (like Lost, Found or Returned) with one click.
 - Approve a claim, and the item is marked as Returned automatically.
 
-Your records are saved in three files inside the `data` folder, so they're still there when you reopen the app. I've included some sample records to try it out.
-
-## How to run it
-You'll need JDK 11 or newer. Open a terminal in the project folder and run:
-
-```
-javac -d out -sourcepath src src/Main.java
-java -cp out Main
-```
-
-Using IntelliJ IDEA? Open the folder, right-click `src`, choose **Mark Directory as > Sources Root**, then run `Main`.
-
 ## What's inside
 ```
 src/Main.java        where the app starts
